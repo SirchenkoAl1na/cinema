@@ -1,0 +1,10 @@
+/vendor/
+
+.env
+config.local.php
+
+.idea/
+.vscode/
+*.log
+Thumbs.db
+.DS_Store
